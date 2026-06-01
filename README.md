@@ -178,20 +178,6 @@ This dashboard enables users to:
 - Profitability Analysis
 - Real-Time Data Integration
 
----
-
-## 👨‍💻 Author
-
-**Abhinav Dubey**
-
-- B.Tech CSE (AI & ML)
-- Data Science & Analytics Enthusiast
-- Power BI Developer
-- Machine Learning Practitioner
-
-GitHub: https://github.com/abhinav-dubey-08
-
-LinkedIn: Add your LinkedIn profile link here
 
 ---
 
@@ -201,4 +187,3 @@ This project is intended for educational, learning, and portfolio purposes.
 
 ---
 
-⭐ If you found this project helpful, consider giving the repository a star!
